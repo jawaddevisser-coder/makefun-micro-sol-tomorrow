@@ -1,8 +1,8 @@
 # SOL Tomorrow: The Sharpest One-Line Call
 
 [![make.fun](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
-[![Rank](https://make.fun/badge/jawaddevisser-coder/makefun-micro-sol-tomorrow/rank.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
-[![Reward](https://make.fun/badge/jawaddevisser-coder/makefun-micro-sol-tomorrow/reward.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
+[![Rank](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/jawaddevisser-coder/makefun-micro-sol-tomorrow/rank.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
+[![Reward](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/jawaddevisser-coder/makefun-micro-sol-tomorrow/reward.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
 
 One sentence, one exact SOL/USD call for tomorrow, one catalyst. Entry for the
 [make.fun bounty "SOL Tomorrow: The Sharpest One-Line Call"](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4).
